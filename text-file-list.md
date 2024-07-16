@@ -7,3 +7,5 @@ command function and ls head file reads
 
 
 ![Screenshot_2024-07-16_09_41_51](https://github.com/user-attachments/assets/abd7b539-bae0-4f94-a6af-a50f825c37f0)
+
+![Screenshot_2024-07-16_09_42_12](https://github.com/user-attachments/assets/c199508d-075e-4fa3-a0fc-241836e1fd03)
