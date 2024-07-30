@@ -20,6 +20,9 @@ insert into vanavil (email,bio,country) values
 ('dharanishs.bdc22@rathinam.in',
 "I'm from perundurai,erode",
 'Erode, Tamilnadu');
+8) select id, email from vanavil
+9) select email,id from vanavil limit 2;
+10) select email,id from vanavil order by id asc;
 
 
 
@@ -40,6 +43,14 @@ insert into vanavil (email,bio,country) values
 ![Screenshot (59)](https://github.com/user-attachments/assets/52321948-b026-43c5-8339-394dc3b3a1d5)
 
 ![Screenshot (60)](https://github.com/user-attachments/assets/16170bef-8841-4a62-a06c-3834d823d5dd)
+![Screenshot (62)](https://github.com/user-attachments/assets/635a2a37-53b1-42f5-ae9e-ec2c5a3df66a)
+
+![Screenshot (61)](https://github.com/user-attachments/assets/be0965de-323e-4fff-b27c-590c5099f76f)
+
+![Screenshot (63)](https://github.com/user-attachments/assets/10cefed3-5f68-4895-ab6f-e6fecb72b1f7)
+
+![Screenshot (64)](https://github.com/user-attachments/assets/cd502aec-2f81-40d9-9474-1170eb3bf02d)
+
 
 
 
