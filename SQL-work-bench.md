@@ -29,7 +29,7 @@ insert into vanavil (email,bio,country) values
 
 11)select email,id from vanavil order by id desc;
 
-
+12) select id,email from vanavil where country ='erode , Tamil nadu';
 
 ![Screenshot (54)](https://github.com/user-attachments/assets/6784422b-513a-47f8-bc1d-d60ec95b283e)
 
