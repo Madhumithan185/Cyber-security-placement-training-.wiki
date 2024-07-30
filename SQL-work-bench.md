@@ -56,6 +56,6 @@ insert into vanavil (email,bio,country) values
 
 ![Screenshot (64)](https://github.com/user-attachments/assets/cd502aec-2f81-40d9-9474-1170eb3bf02d)
 
-
+![Screenshot (65)](https://github.com/user-attachments/assets/b3b2082d-c73f-40a0-9948-49fd37c11a2a)
 
 
