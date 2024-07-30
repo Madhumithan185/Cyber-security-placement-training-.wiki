@@ -7,6 +7,21 @@ enter commands and run the command:
 5) insert into vanavil (email,bio,country) values ( 'hello@world .com', 'i love strangers!', 'india' ); 
 6) select *from vanavil ;
 
+insert into vanavil (email,bio,country) values
+('rathinam@rcas.com',
+'hello everyone',
+'China'),
+('vanakkam@kovai.in',
+'welcome to kovanputhur!',
+'Tamilnadu'),
+('akbarsha@rathinam.in',
+'I am a rcas student.',
+'Kerala'),
+('dharanishs.bdc22@rathinam.in',
+"I'm from perundurai,erode",
+'Erode, Tamilnadu');
+
+
 
 ![Screenshot (54)](https://github.com/user-attachments/assets/6784422b-513a-47f8-bc1d-d60ec95b283e)
 
@@ -23,4 +38,8 @@ enter commands and run the command:
 ![Screenshot (58)](https://github.com/user-attachments/assets/4257f277-41ce-4d09-8681-aaa9dab65b7f)
 
 ![Screenshot (59)](https://github.com/user-attachments/assets/52321948-b026-43c5-8339-394dc3b3a1d5)
+
+![Screenshot (60)](https://github.com/user-attachments/assets/16170bef-8841-4a62-a06c-3834d823d5dd)
+
+
 
