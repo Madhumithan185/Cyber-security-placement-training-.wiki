@@ -30,7 +30,10 @@ insert into vanavil (email,bio,country) values
 11)select email,id from vanavil order by id desc;
 
 12) select id,email from vanavil where country ='erode , Tamil nadu';
+
 13) select id,email from vanavil where id>1
+
+14)select id,email from vanavil where country='china' and email like 'r%';
 
 
 ![Screenshot (54)](https://github.com/user-attachments/assets/6784422b-513a-47f8-bc1d-d60ec95b283e)
@@ -64,7 +67,7 @@ insert into vanavil (email,bio,country) values
 
 ![Screenshot (67)](https://github.com/user-attachments/assets/2f703024-3394-45da-a0a7-b601b330db0b)
 
-
+![Screenshot (68)](https://github.com/user-attachments/assets/60f22af4-a937-422e-88a1-81df947d119c)
 
 
 
