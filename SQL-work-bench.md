@@ -20,9 +20,14 @@ insert into vanavil (email,bio,country) values
 ('dharanishs.bdc22@rathinam.in',
 "I'm from perundurai,erode",
 'Erode, Tamilnadu');
+
 8) select id, email from vanavil
+
 9) select email,id from vanavil limit 2;
+
 10) select email,id from vanavil order by id asc;
+
+11)select email,id from vanavil order by id desc;
 
 
 
