@@ -30,6 +30,8 @@ insert into vanavil (email,bio,country) values
 11)select email,id from vanavil order by id desc;
 
 12) select id,email from vanavil where country ='erode , Tamil nadu';
+13) select id,email from vanavil where id>1
+
 
 ![Screenshot (54)](https://github.com/user-attachments/assets/6784422b-513a-47f8-bc1d-d60ec95b283e)
 
@@ -57,5 +59,23 @@ insert into vanavil (email,bio,country) values
 ![Screenshot (64)](https://github.com/user-attachments/assets/cd502aec-2f81-40d9-9474-1170eb3bf02d)
 
 ![Screenshot (65)](https://github.com/user-attachments/assets/b3b2082d-c73f-40a0-9948-49fd37c11a2a)
+
+![Screenshot (66)](https://github.com/user-attachments/assets/c95c6ac2-836b-4680-8525-2c0a7548df09)
+
+![Screenshot (67)](https://github.com/user-attachments/assets/2f703024-3394-45da-a0a7-b601b330db0b)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
